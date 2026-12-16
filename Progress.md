@@ -3,3 +3,4 @@
 |---|---|---|---|---|
 | 2026-12-13 | Task 1 | [Sugar production](Task-1/2026-12-13-sugar-production.md) | [逐句批改](Task-1/2026-12-13-sugar-production-review.md) | 5.0（原图缺失，TA 暂估） |
 | 2026-12-15 | Task 1 | [Melbourne clubs](Task-1/2026-12-15-melbourne-clubs.md) | 原稿已存档 | 待批改 |
+| 2026-12-15 | Task 1 | [Household spending](Task-1/2026-12-15-household-spending.md) | 原稿已存档 | 待批改 |
