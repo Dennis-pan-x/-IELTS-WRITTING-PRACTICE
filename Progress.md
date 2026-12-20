@@ -5,3 +5,4 @@
 | 2026-12-15 | Task 1 | [Melbourne clubs](Task-1/2026-12-15-melbourne-clubs.md) | 原稿已存档 | 待批改 |
 | 2026-12-15 | Task 1 | [Household spending](Task-1/2026-12-15-household-spending.md) | 原稿已存档 | 待批改 |
 | 2026-12-15 | Task 1（题型待确认） | [University education](Task-1/2026-12-15-university-education.md) | 原稿已存档 | 待批改 |
+| 2026-12-18 | Task 1 | [College café layout](Task-1/2026-12-18-college-cafe.md) | 原稿已存档 | 待批改 |
