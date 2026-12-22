@@ -1,10 +1,99 @@
-# IELTS Writing Practice
-雅思写作长期练习、批改与复盘。
+# 雅思作文原稿
 
-- [Task 1](Task-1/)：小作文
-- [Task 2](Task-2/)：大作文
-- [Grammar Errors](Grammar-Errors.md)：高频错误
-- [Progress](Progress.md)：进步记录
-- [AGENTS.md](AGENTS.md)：AI 批改规范
+按写作日期排列，保留原文拼写、语法和分段。查看[学习计划与批改记录](LEARNING.md)。
 
-每篇使用 YYYY-MM-DD-topic.md 命名。保留原文，批改另存为 YYYY-MM-DD-topic-review.md，不覆盖原稿。
+<a id="essay-01"></a>
+
+## 2026-12-13 · Task 1 · 甘蔗制糖流程
+
+The diagram below illustrates the production process for producing sugar from raw materials to  end products.
+
+Overview, the sugar production process consistes of 7 distinct steps. it started at growing sugar cane, and ended at drying and cooling process. the biggest change is step three which turn solid raw materials into liquid.
+
+At the first stage in the process of production sugar, sugar canes growing for 12-18 month befor it is harvested by machines or labors. and then,  it is crushed by special machine which turn sugar canes into juice.  
+
+After crushing process, the juice is purifyed by limestonefilter to remove any impurities. then in the next process, the resulting liquid is  heated by a evaporator that remove mositure and turn the juice into syrup, at the following step which alled centrifuge, seprates sugar crystals from syrup, finally, into the last step,drying and cooling witch shaped sugar as solid block.
+
+---
+
+<a id="essay-02"></a>
+
+## 2026-12-15 · Task 1 · 家庭消费支出
+
+The bar chart below shows the details about households spending of weekly wages in a country  between 1968 and 2018.
+
+Overall, it is clear that food was the biggest expending project in 1968, whereas Leisure became the most spended bill in 2018. meanwhile, the percentage of household goods was similar in those two years, and people spending on housing and leisure witnessed a sharp increase.
+
+In detail, there is no doubt that food was the primary project on families bills, it was accounted for 35% in 2018, compared with other 7 projects, there are no one over 10% on weekly income.  meanwhile, theprojects of household goods, personal goods, and transport as well as lisure were similar around 15% to 17% in 1968.
+
+In contrast, the structure of families expenditure was changed in 2018. lisure bacame the highest project by roughly 23%, whereas food only ranked at  threeth with around 13%. the expenditure on fuel and power as well as chlothing and footware witnessed a signifcant drop.
+
+---
+
+<a id="essay-03"></a>
+
+## 2026-12-15 · Task 1 · 墨尔本俱乐部
+
+The chart below shows details about the number of  joiners in five distict clubs at a city center in Melbourne, Australia between 2000 to 2020.
+
+Overall, it is clear that film club is most popular club among those activety group. whereas the player number of Table tennis witnessed a sharp increase after 2010. the the figure of Martial art shows a relatively stable  during the whole stage. 
+
+In detail, the number of particpants in  film club is highest than other four club, wich start at around  65 in 2020 and experienced a slight drop before it recovered to original date in 2020. by contrast, the number of table tennis is lowest than others , and it started merely 18 in 2000. However it become the most increased club from 2010 with only 20 to 50 in 2020, before it remain relatively stable in 2010.
+
+the number of participants in Amature dramatics witness a signifcant decrease from 30 to 15 in2020 before it rose from about 27 to 30 in 2005.
+
+---
+
+<a id="essay-04"></a>
+
+## 2026-12-15 · Task 2 · 大学教育与实用技能
+
+in morden day  society, it is quite common that most students  have opportunity to studying in university. some peolple assume college should concentrats on pure knowledge. my view is that practical skills are more helpful of students future.
+
+those people who believe universities should focus on impacting acadamic contents mainly because  system academic knowledge can cultivate students potential talent. this is because by studing system courses under they subject , students have a lots of opportunities to find ing some fields appealing them, therefore, by learning those classes, they were more likely to find the career which they want to dedicate they whole life.
+
+However, my view is colleges should cultivate at least one core skill for students, help them prepareing for employment in future. this is because most students shortage of experience on social market, such as they don't know what kind of skills are social needed, and how extent competition they might encounter in the future.  so , if they were gaive a mature skill in college, it is expected that they were more easily to find a job after gratuate form university. in addition , students who have a core skill never mind loss they job in some time, it helps them improvement they risk resistance and gives them garenteen in the uncertained future.
+
+in conclusion, desepite there some reason for colleges shuld focus on academic knowedge. my fimely believe universities shuld give students skills , due to the benefits of skill to resistant future risks and provide life insurance.
+
+---
+
+<a id="essay-05"></a>
+
+## 2026-12-18 · Task 1 · 大学咖啡厅布局
+
+The two pictures below illustrate  the differences about the  original layout and current perposal of a college cafe.
+
+Overall, we can see that the current layout involves a lot of differences than it was before. the most noticeable change is outdoor area, whereas the layout of indoor are similar it was before redesigned, the changes of this area are largely involes function bout some small sections. however, there are also some section didn't changed such as tolets, and the constructure of the whole room.
+
+It is clear that the biggest change was  a new  barbucue  area in outdoor with multipal seating equipments, and two door was added on the wall. another biger change was about function of two room which located in the middle of the hall, they became take way food and coffee bar respectively in stead of staff dinning room.
+
+there also some small changes, we can see a new salad bar was added in the west of the hall. and the bin became recycling bin.
+
+---
+
+<a id="essay-06"></a>
+
+## 2026-12-19 · Task 2 · 高层住宅与住房需求
+
+In modern-day society, it is quite common that most big city have a large quantity of tall buildings to provide enough houses. while some argue that it is the best way to offer large demanding of homes. i cannot fully agree with this statement.
+
+those people who argue that it is the best way to resolve the probelms of house demangding mainly because apartment are often cheaper than those houses. this due to it's vertical structure saves space of the land usage. so ,via buy a apartment, it is expected that people have lower financial strees , so they can more easily to fell satisfication for they life, and have more spear money to shopping. as a result, it not only resolve the problem of housing requiring, but also  benefits on local economy. 
+
+However, i largely disagree with this statement, which primarily  beause the raw materials of build high buildings, cement and steel, it is undeniable that cement is the most important materials of construction tall buildings. whereas the process of production cement will emmis a large quantity of carbon dioxide. as a result ,by building more and more tall blocks,it is likely that the factory of production cement can be see everwhere, which not lead to a serious of eco-system probelms, and  also pose a threat to neary enviorment.
+
+In conclusion, despite the benefits of costs and economy, it is my firmly believe that it is not best way to resolve housing demand.due to the concern of the eco-system and enviorment.
+
+---
+
+<a id="essay-07"></a>
+
+## 2026-12-20 · Task 1 · 图书馆会员与借阅量
+
+The charts below show the information about age group detials, and the number of loans as well as the category of all kinds of loans in a town library.
+
+Overall,  it is clear that adults  was the biggest  age group of library members, which accounted  for half of totally numbers. we can see the fiction both of children and adults  were  more popular than other categories, whereas records such as childern DVD and adults audio books were just accunted for small part of total loans. the trend of book renting witnessed a fluctuate growth in the charts period.
+
+In detail, it is undeniable that adults were the most primary group, which represented  51% of total members, while children was the second team by 22% of  total members. meanwhile, the fiction was the most favorable category, both two fiction  represented 38% of total in 2016. while adults non-fiction also the second biggest category of those sorts with 13% of total loans.
+
+The lowest figure of loans was in 2007 with only 16,000. it grew continusily to 2010, reached about 22,000 in total in 2016.
