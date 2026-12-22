@@ -97,3 +97,17 @@ Overall,  it is clear that adults  was the biggest  age group of library members
 In detail, it is undeniable that adults were the most primary group, which represented  51% of total members, while children was the second team by 22% of  total members. meanwhile, the fiction was the most favorable category, both two fiction  represented 38% of total in 2016. while adults non-fiction also the second biggest category of those sorts with 13% of total loans.
 
 The lowest figure of loans was in 2007 with only 16,000. it grew continusily to 2010, reached about 22,000 in total in 2016.
+
+---
+
+<a id="essay-08"></a>
+
+## 2026-12-22 · Task 1 · 农场布局变化
+
+The maps illustrate the layout differences  of a farm from 1950 to current.
+
+Overall， it is clear that the whole shape of farm was not change, while the biggest difference cames from the northeast feild of the farm. this field was separated four sections. the middlewest area was not change alot, which generally sames as it before, excepte a small farm shop. 
+
+we can see that the northeast part of map. the original sheep area was removed, and there were added four new feilds, two small parking area, camping field, and solar panals. among those the biggest one was camping field.
+
+The most noticeable change between old layout and current plan was Barn, which was changed to the end of fork road in centeral area. meanwhile, it's original location was changed as arange of  Holliday cottages. another noticeable changes is that the main road was truns to track totally. farmhouse in south-west was same both of  location and size than it was before.
