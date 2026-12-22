@@ -11,7 +11,7 @@
 | 2026-12-18 | [大学咖啡厅布局](README.md#essay-05) | Task 1 | 待批改 |
 | 2026-12-19 | [高层住宅与住房需求](README.md#essay-06) | Task 2 | 待批改 |
 | 2026-12-20 | [图书馆会员与借阅量](README.md#essay-07) | Task 1 | [5.0 · 逐句复盘](#library-review) |
-| 2026-12-22 | [农场布局变化](README.md#essay-08) | Task 1 | 待批改 |
+| 2026-12-22 | [农场布局变化](README.md#essay-08) | Task 1 | [5.0 · 农场复盘](#farm-review) |
 
 大学教育一文原标为 Task 1，按议论文内容归入 Task 2。评分仅供练习参考。
 
@@ -111,3 +111,13 @@ The library recorded about 16,000 loans in 2007, the lowest figure in the period
 ## 后续批改方式
 
 先读近期原文和错题。新作文按日期加入 README.md，原文不改。批改和练习统一写在本文件。按雅思四项标准估分，注明缺失的题目材料。逐句列出原文、改法和简短中文解释，区分错误与可选优化，归纳三个重点并配两三道练习。只记录有依据的成绩和进度。
+
+<a id="farm-review"></a>
+
+## 2026-12-22 · 农场布局变化
+
+按可能对应的 Cambridge 20 Test 2 暂估 5.0（TA 5、CC 6、LR 5、GRA 4），未收到原图。比咖啡厅一篇分句更清楚，平均句长从 21 词降至约 15 词，但句号后小写从 5 处增至 8 处。道路变化方向需核对。
+
+1. 先区分变化与被改造。The farm’s shape did not change. / The barn was converted into holiday cottages.
+2. 每句检查主语和动词。Another noticeable change was ... / Two parking areas were added.
+3. 句首大写，检查拼写。field、panels、central、holiday。原稿中 we can see that the northeast part of map. 没写完，可改为 The north-eastern part of the farm changed the most.
