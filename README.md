@@ -111,3 +111,17 @@ Overall， it is clear that the whole shape of farm was not change, while the bi
 we can see that the northeast part of map. the original sheep area was removed, and there were added four new feilds, two small parking area, camping field, and solar panals. among those the biggest one was camping field.
 
 The most noticeable change between old layout and current plan was Barn, which was changed to the end of fork road in centeral area. meanwhile, it's original location was changed as arange of  Holliday cottages. another noticeable changes is that the main road was truns to track totally. farmhouse in south-west was same both of  location and size than it was before.
+
+---
+
+<a id="essay-09"></a>
+
+## 2026-12-22 · Task 1 · 港口布局变化
+
+The diagrams above illustrate the changes of the layout of a harbour between in 2000 and current .
+
+Overall, it is clear that compared with the 2000, the layout of this bay changed a lot, while there were also some places not changed, such as publich beach in the northeast of harbour, and the main road , as well as the location of two parking lots.
+
+In details, the most noticeable change was the southeast of the bay. the disused castle was changed to a hotel, while a wind road connect to it, and we can see the public beach in 2000 beacame the private beach for the hotel.
+
+there were also some small changes, such as the dock became two instead of one .  meanwhile, the fishing boats area changes the location with marina private yachts, so it was bigger than befor. the road which connect to the car park in south-west of coner was removed , and it was turned to the west side of it .
