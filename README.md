@@ -116,12 +116,12 @@ The most noticeable change between old layout and current plan was Barn, which w
 
 <a id="essay-09"></a>
 
-## 2026-12-22 · Task 1 · 港口布局变化
+## 2026-12-25 · Task 1 · 商店开业与关闭数量
 
-The diagrams above illustrate the changes of the layout of a harbour between in 2000 and current .
+The diagram above illustrates the details about the shops dead  and started from 2100 to 2018 in a country.
 
-Overall, it is clear that compared with the 2000, the layout of this bay changed a lot, while there were also some places not changed, such as publich beach in the northeast of harbour, and the main road , as well as the location of two parking lots.
+Overall, it is clear that both those tow lines were fluctauated during the whole period. while the the fluctuation of  closed shops were more intensive than shops opening.
 
-In details, the most noticeable change was the southeast of the bay. the disused castle was changed to a hotel, while a wind road connect to it, and we can see the public beach in 2000 beacame the private beach for the hotel.
+we can see that at the beginning, the number of new started shops were bigger than the number of closed, with about 8500 and 6500 respectively in 2100. whereas in 2014, those two figures were roughly similar. however, in the end of period , the figure of those two items reversed, the number of closed shops were larger more than shops opening, with about 5100 and 3000 respectively.
 
-there were also some small changes, such as the dock became two instead of one .  meanwhile, the fishing boats area changes the location with marina private yachts, so it was bigger than befor. the road which connect to the car park in south-west of coner was removed , and it was turned to the west side of it .
+the most noticeable change was that The figure of closures shops witnessed a sharp decrease over the perid of 2014 to 2016, and reached a peak at 2015 with only 500 , and reminded stable after rest period.
