@@ -10,6 +10,8 @@
 | 2026-12-15 | [大学教育与实用技能](README.md#essay-04) | Task 2 | 待批改 |
 | 2026-12-18 | [大学咖啡厅布局](README.md#essay-05) | Task 1 | 待批改 |
 | 2026-12-19 | [高层住宅与住房需求](README.md#essay-06) | Task 2 | 待批改 |
+| 约 2026-12-19 | [乙醇生物燃料循环](README.md#essay-10) | Task 1 | 待批改 |
+| 约 2026-12-19 | [是否应该为未来存钱](README.md#essay-11) | Task 2 | 待批改 |
 | 2026-12-20 | [图书馆会员与借阅量](README.md#essay-07) | Task 1 | [5.0 · 逐句复盘](#library-review) |
 | 2026-12-22 | [农场布局变化](README.md#essay-08) | Task 1 | [5.0 · 农场复盘](#farm-review) |
 | 2026-12-22 | [港口布局变化](README.md#essay-09) | Task 1 | 待批改 |
