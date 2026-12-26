@@ -86,28 +86,6 @@ In conclusion, despite the benefits of costs and economy, it is my firmly believ
 
 ---
 
-<a id="essay-10"></a>
-
-## 约 2026-12-19 · Task 1 · 乙醇生物燃料循环
-
-The chart below illustrates how the ethanal, a biofuel generated in a biocycle.Overall, it is clear that it is complexed biocycle which started from trees and plants. after it be harvested and be processed by a serious of processings, the Ethanol products be generated. and then it be filled into transportations, finally become carbon dioxied came back to air.In detail, sunlight and carbon deoxied as a kind of energy be intaked by trees and plants, when they are grows up, them be harvested by the machine, after a seriouse of peorcessing, it become cellulose and sugars. after added some microbe into it, finnaly Ethanol be generated. as a kind of biofuel, those petrol be fill into all kinds transportation vircals such as airplane, truck as well as cars. after be exausted by those machines, carbon deoxide be emmited, and it automatically into air, fannaly in to anyther cycle .
-
----
-
-<a id="essay-11"></a>
-
-## 约 2026-12-19 · Task 2 · 是否应该为未来存钱
-
-In morden society, it is quite common that many people have different perspective of save mony for future. some of them thought save mony is a good habit, other think  should use it out ever month. a largely agree the first one.
-
-those people who are not tend to save money maybe because money will decrease as the infection. such as the price of a tv is 500 $ before 10 years,whereas it worth 1000$ in resent year. as a reaction, they assume they should use money as soon as possible. there are anyther reason may hold by them that we should live in moment of right now, this because they thought we should enjoy something early in they are young rather then enjoy something when they are old.
-
-However, i largely agree the staement of saveing money for the future. it mainly because money can gives you support when you need help. like when you have a woundful businees idea, your have not need to wearing about money to start it. it is a really important factor for you successful in the future. as a result, by saveing money , you can fulfill your dream and acreer with no problem of mony. typically  money is the biigest problem for ones success. anyther reason i agree with statement is that it can help us to cope with those situations unexpected.
-
-in conclusion, despite there are a lots of factors for spending money on time, my view is that we should save money for future, because the benfits of it.
-
----
-
 <a id="essay-07"></a>
 
 ## 2026-12-20 · Task 1 · 图书馆会员与借阅量
@@ -147,3 +125,18 @@ Overall, it is clear that both those tow lines were fluctauated during the whole
 we can see that at the beginning, the number of new started shops were bigger than the number of closed, with about 8500 and 6500 respectively in 2100. whereas in 2014, those two figures were roughly similar. however, in the end of period , the figure of those two items reversed, the number of closed shops were larger more than shops opening, with about 5100 and 3000 respectively.
 
 the most noticeable change was that The figure of closures shops witnessed a sharp decrease over the perid of 2014 to 2016, and reached a peak at 2015 with only 500 , and reminded stable after rest period.
+
+---
+
+<a id="essay-10"></a>
+
+## 2026-12-26 · Task 2 · 糖价与健康
+
+In modern-day society, it is undeniable that people more  and more touch importance of health, it is argue that sugar espicially from manufactured meterials is unhealth, i largely agree with this statement. 
+
+Those people who against this idea mainly assume that sugar is the most common and cheap item which can give people simple pleasure and lets them feelling happness. so, if we want controling by improveing price of it , it is expected that those people who straggling in proverty will loss the main way to access simple happness. which not only effects them's mental health, but also might bring some social anceity.
+
+Howevery, i largelly agree with statement. the most immediately reason is that sugar bring larger stress to healthcare institution.
+ it is because sugar is the most potencial killer of the health,as most of us knew about , by over-intaking sugar, it is likely leding a series of probelm of health, such as obsity, high-pressure of heart, or vessile congestion. as a result, this sorts of patients use large parts of  health resources, leding to other peolpel who have real physical problems can't access the medical treatment. therefore, by improving the price of sugar, the government can easiy reduce the sugar over-intaked, which not only encourage people to cultivate the healthy life style, but also decreases the wasteing of healthcare resources.
+
+In conclusion, despite the concern of some advantages of low price of sugar. i firm believe that the price of sugar should be promoted, due to the benefits of healthy life style and medical resources.
