@@ -140,3 +140,18 @@ Howevery, i largelly agree with statement. the most immediately reason is that s
  it is because sugar is the most potencial killer of the health,as most of us knew about , by over-intaking sugar, it is likely leding a series of probelm of health, such as obsity, high-pressure of heart, or vessile congestion. as a result, this sorts of patients use large parts of  health resources, leding to other peolpel who have real physical problems can't access the medical treatment. therefore, by improving the price of sugar, the government can easiy reduce the sugar over-intaked, which not only encourage people to cultivate the healthy life style, but also decreases the wasteing of healthcare resources.
 
 In conclusion, despite the concern of some advantages of low price of sugar. i firm believe that the price of sugar should be promoted, due to the benefits of healthy life style and medical resources.
+
+---
+
+<a id="essay-11"></a>
+
+## 2026-12-26 · Task 1 · 机场布局变化
+
+The maps illustrates the differences of an airports layouts between  it looks current and  and the change plan of future.
+
+Overall, it is clear that the biggest change is  the gates will add a lot , and the gates corridor will become the shape. in contrast , the security passport control and the passport control customs will not change. And  the also the two gates of departure and arrivals will be remained.
+
+in detail, we can see the most noticeable change is about the corridor of gate , it will become a fork shape, and the number of gates will rise from 8 to 18 after development. There are also another changes is about the walkway, it will turn to the sky train.
+
+Shops will be added between security passport control and sky train.
+while in the southwest corner , the check-in area will move to tight sides from lift-sides, and a bag drop area will replace it original site. What is more , a code and a car hire areas will be added in southwest corner and south-east corner respectively ,and another  cafe and a ATM will be added in east of main hall.
