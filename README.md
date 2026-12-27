@@ -2,6 +2,22 @@
 
 按写作日期排列，保留原文拼写、语法和分段。查看[学习计划与批改记录](LEARNING.md)。
 
+<a id="essay-12"></a>
+
+## 2026-11-06 · Task 1 · 美国四个行业的就业人数变化
+
+原标注为 Task 2，按折线图归类。
+
+The line graph shows the details round the figure of positions in four industries in America over a period of 60 years.
+
+Overall, it is clear that the manufacturing provided the largest position share than others, where as the retail and healthcare section show the same trends over chart . in comparison, agriculture was the most smaller
+
+Section of jobs provided .
+
+In details, at the beginning, the manufacturing offers the highest number of jobs at 15 million in 1960, and then rose significantly to a peak by 20 million in 1980, before the end of period by about 13 million in 2020, which be overtook by retail and healthcare sections. by contrast, Agriculture was the second most larger industries of jobs supplement, with about 6 million initially , while it be soon surpassed by retail and healthcare successively before dropped to merely 2 million in 1980 , and then remained this level stablely.
+
+---
+
 <a id="essay-01"></a>
 
 ## 2026-12-13 · Task 1 · 甘蔗制糖流程
