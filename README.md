@@ -193,3 +193,17 @@ in detail, we can see the most noticeable change is about the corridor of gate ,
 
 Shops will be added between security passport control and sky train.
 while in the southwest corner , the check-in area will move to tight sides from lift-sides, and a bag drop area will replace it original site. What is more , a code and a car hire areas will be added in southwest corner and south-east corner respectively ,and another  cafe and a ATM will be added in east of main hall.
+
+---
+
+<a id="essay-12"></a>
+
+## 2026-12-29 · Task 2 · 在线观影与影院剧院
+
+In modern-day society, it is quite common that people choose  to watch movies online. some argure that cinema and theater are no longer important because of internet. my view is that they are essential a part of  both economic and  culture.
+
+Those people who believe the conventional places to watch films are out-time mainly argure that  watching online  is more convenient and more efficiency, as well as more economic. this because watching movies online not only save a lot of time, but also save money , due to the removes the commutes of transportation and chpeaper membership subscribe prices respectively. such as we can watch many videos under a membership subscription in BILIBILI. therefore, from this perspective, conventional cinema and theater no longer important.
+
+However, my view is theater and cinema stll meanful for the economic and local culture . it is  primarly because they are the vital parts of both economy and social culture. theaters and cinemas represent two main blocks in the chain of social economy and culture, and involves a series of industries and employments. like film industroy, advertising industries, actors, as well as advertisers. if people refuse to watch performences in those places, it is likely those industries will be effected, and employments in those fields will be inflenced. therefore, those two institutions are really essential for a health economic and culture.
+
+In conculsion, despite the advantages of watch movies online, i firmly believe that they are still important, due to the benefits of the economic and employments.
