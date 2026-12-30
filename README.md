@@ -207,3 +207,17 @@ Those people who believe the conventional places to watch films are out-time mai
 However, my view is theater and cinema stll meanful for the economic and local culture . it is  primarly because they are the vital parts of both economy and social culture. theaters and cinemas represent two main blocks in the chain of social economy and culture, and involves a series of industries and employments. like film industroy, advertising industries, actors, as well as advertisers. if people refuse to watch performences in those places, it is likely those industries will be effected, and employments in those fields will be inflenced. therefore, those two institutions are really essential for a health economic and culture.
 
 In conculsion, despite the advantages of watch movies online, i firmly believe that they are still important, due to the benefits of the economic and employments.
+
+---
+
+<a id="essay-13"></a>
+
+## 2026-12-30 · Task 2 · 全球时尚趋势
+
+In modern-day society, it is undeniable that young people wear the  fashing clothing to express their peosonality. I argue that  the social media plays a important role on this trand, and i firmly believe  this is a positive development .
+
+It is understandable that the social media exsorts a big influence on the promopting of global fashion trand, fast-fashion brands can be another key point. This mainly because social media can easily saperate a new fashion style over the world in only one night. therefore, as a result, people can easily find new styles which attracte them, and buy it in fast-fashion shops, such as ZARA and H&M. which not only help them express themselves lifestyle, but also push the trand diffiusion in their country.
+
+In my perspective, it is a positive development. this mainly because glaobal fashion trand facilitates the culture diversity. To be more specific, destincted foreign culture styles give people much more choices, help them express the personality of themselves. For instance, jeans represent a leisure lifestyle, whereas suits sign a career signal. as a result, by alow the saperating of glaoble fashion style, it is likely that the economy and culture might be activity by the impacting of foreign culture, thereby makes the culture market more vibrant. In addition, there is another point can be taken seriously, like foreign culture might conflict with local  trandition, goverment should take balence on it.
+
+In conclusion, global fashion saperates by the social media and fast-fashion brands. and i firmly believe it is a postive development, due to the benefits on the economy and culture vibrant.
