@@ -221,3 +221,17 @@ It is understandable that the social media exsorts a big influence on the promop
 In my perspective, it is a positive development. this mainly because glaobal fashion trand facilitates the culture diversity. To be more specific, destincted foreign culture styles give people much more choices, help them express the personality of themselves. For instance, jeans represent a leisure lifestyle, whereas suits sign a career signal. as a result, by alow the saperating of glaoble fashion style, it is likely that the economy and culture might be activity by the impacting of foreign culture, thereby makes the culture market more vibrant. In addition, there is another point can be taken seriously, like foreign culture might conflict with local  trandition, goverment should take balence on it.
 
 In conclusion, global fashion saperates by the social media and fast-fashion brands. and i firmly believe it is a postive development, due to the benefits on the economy and culture vibrant.
+
+---
+
+<a id="essay-14"></a>
+
+## 2026-12-31 · Task 2 · 出国留学与实践项目
+
+In modern-day society,it is quite common that students go to study in a foreign country. while there are a number of problems of the contents  of the undergratuate stage, i argue that the benefits can outweight those drawbacks.
+
+The most obvious disadvantge of the statements is that they might loss some valuable  time wich initially belong to their majour study. This is because by taking this kind of projects during  the  undergratuate period,  it is expected that it will stand a lot of precious time. therefore, as a result , it is likely that their academic level maybe decrease. which not only leads them lossing the confident on they subject, but also might effect the career development in their majour field.
+
+However, there are can be  a lot of benefits, among which the leading one is that those two projects can improve their overall ability. For instance, studying abroad can abroden students horizentation, and working in a workshop can give them a preview  accessing of real work. as a result , by taking those two aciticity , it is likely that students much more undersanding whats the real problem they need to resolve in the future position, and how other  country's to deal with this kind problems . which not only help them have the practical perspective in the majour field, but also lead them accumulates the valuable experience for the future.
+
+In conculsion, despite the concern of the drawbacks. i firmly believe that the benefits can be outweight those disadvantages, due to the advantages of those two acitivities.
