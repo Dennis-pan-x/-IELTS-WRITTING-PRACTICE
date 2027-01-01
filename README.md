@@ -235,3 +235,31 @@ The most obvious disadvantge of the statements is that they might loss some valu
 However, there are can be  a lot of benefits, among which the leading one is that those two projects can improve their overall ability. For instance, studying abroad can abroden students horizentation, and working in a workshop can give them a preview  accessing of real work. as a result , by taking those two aciticity , it is likely that students much more undersanding whats the real problem they need to resolve in the future position, and how other  country's to deal with this kind problems . which not only help them have the practical perspective in the majour field, but also lead them accumulates the valuable experience for the future.
 
 In conculsion, despite the concern of the drawbacks. i firmly believe that the benefits can be outweight those disadvantages, due to the advantages of those two acitivities.
+
+---
+
+<a id="essay-15"></a>
+
+## 2027-01-01 · Task 2 · 剑雅8 Test 1 · 父母与学校教育（模考限时完成，AI批改5.5）
+
+In modern-day society, it is quite undeniable that children can recive  good deucation from parents or public school. some argue that parents should be the most important factors to teacher their kids. my view is that school is the right place to cultivate childern.
+
+It is understandable that some peolple believe parents have responsibility to teach their children how to be a outsadanting person in the future. we often say that parents can be the first teacher of their babies. this is because parents give thier kids the all aspacts of education in their babies ealy time, and they are the biggest factors to influence children's behaviour. but most parents have not recived system study how to be a good parents, and what kind of personality they can give their children totally depents on they personal experiences. so ,it is likely that ,If some parents lack of this kind of knowledge, they might impact some bad habits to cheir child.
+
+However, my view is that school should be the most suitable places to forster childern . this is because school has the systmatic education means , and teachers recived  professional study to conduct teaching classes. therefore, children can recive much more formal and professional guide in the school .  in other words, school is a kind of place to do thid job in order to this problem.
+
+In conculsion , despite of the concern of parents influences on children, i firmly believe that school is the right place to learn this, due to the benefits of systematic classes and profession teacher.
+
+---
+
+<a id="essay-16"></a>
+
+## 2027-01-01 · Task 1 · 剑雅8 Test 1 · 土地退化（模考只写一半）
+
+Those two charts beside illustrate the primary causes of woldwide land degratation and land degradation by three specific  region over the period in 1990.
+
+Overall, it is clear that over-grazing was the most important reason for the worldwide land degradation, while Europe was the biggest region which has the most terrible land degradation .
+
+In detail, the  over-grazing category was the biggest one reason for the worldwide land degradation, which accounted 35% in total. while deforestation was the second problem,which  represented 30% in total. The over-cultivation and other reason totally accounted 35% share for the land degradation.
+
+Among those three regions that cause of land degradation the leading one was that Europe , which represented 23% of total, to be more specific, deforestation,over-cultivation and over-grazing shared 9.8% ,7.7% and 5.5% respectively. However, the biggest over-grazing area was Oceania with 11.3% of total shares. for the North Amaria, the figures of this area were lower than other regions.
