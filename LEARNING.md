@@ -16,6 +16,8 @@
 | 2026-12-20 | [图书馆会员与借阅量](README.md#essay-07) | Task 1 | [5.0 · 逐句复盘](#library-review) |
 | 2026-12-22 | [农场布局变化](README.md#essay-08) | Task 1 | [5.0 · 农场复盘](#farm-review) |
 | 2026-12-22 | [港口布局变化](README.md#essay-09) | Task 1 | 待批改 |
+| 2027-01-01 | [父母与学校教育](README.md#essay-15) | Task 2 | [模考复盘](#mock-20270101) · 限时完成，原稿标注 AI 5.5，本次独立估分 5.0–5.5 |
+| 2027-01-01 | [土地退化](README.md#essay-16) | Task 1 | [模考复盘](#mock-20270101) · 自述完成一半，现稿约 5.0 |
 
 大学教育一文原标为 Task 1，按议论文内容归入 Task 2。评分仅供练习参考。
 
@@ -125,3 +127,13 @@ The library recorded about 16,000 loans in 2007, the lowest figure in the period
 1. 先区分变化与被改造。The farm’s shape did not change. / The barn was converted into holiday cottages.
 2. 每句检查主语和动词。Another noticeable change was ... / Two parking areas were added.
 3. 句首大写，检查拼写。field、panels、central、holiday。原稿中 we can see that the northeast part of map. 没写完，可改为 The north-eastern part of the farm changed the most.
+
+<a id="mock-20270101"></a>
+
+## 2027-01-01 · 剑雅 8 Test 1 限时模考
+
+按空格分词并排除独立标点，大作文约 257 词，小作文约 155 词。只统计现稿，缺少分项耗时和到点版本，无法推算打字速度。自述上次正式考试也未写完小作文。
+
+- Task 2 立场清楚。12 月 5 日的 money can gives 已进步到 parents can be，但 12 月 15 日的 they subject 和本篇 they personal experiences 说明 their 仍需练习。补充课堂合作的具体场景，解释孩子如何学会承担责任。
+- Task 1 概述抓住全球主因及受影响最重的地区。注意 the 1990s、accounted for 35% 和 23% of Europe’s land。把三地总比例放在一起，再比较各自主因。
+- 下次模考记录两篇起止时间和到点词数。大作文第 40 分钟切换，小作文用 2 分钟选数据、3 分钟引言概述、13 分钟写两段细节、2 分钟检查。优先核对句首大写、动词和数据分母。
