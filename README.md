@@ -263,3 +263,16 @@ Overall, it is clear that over-grazing was the most important reason for the wor
 In detail, the  over-grazing category was the biggest one reason for the worldwide land degradation, which accounted 35% in total. while deforestation was the second problem,which  represented 30% in total. The over-cultivation and other reason totally accounted 35% share for the land degradation.
 
 Among those three regions that cause of land degradation the leading one was that Europe , which represented 23% of total, to be more specific, deforestation,over-cultivation and over-grazing shared 9.8% ,7.7% and 5.5% respectively. However, the biggest over-grazing area was Oceania with 11.3% of total shares. for the North Amaria, the figures of this area were lower than other regions.
+---
+
+<a id="essay-17"></a>
+
+## 2027-01-02 · Task 2 · 无人驾驶汽车（全真模考，AI批改5.5；Task 1未写完）
+
+In modern-day society, it is undeniable that driverless car is a  hot topic through all the world. despite some concerns on it's problems, my view is that the benefits outweight those drawbacks.
+
+The most obvious disadvantage is that people lack of trust on the the technology of driverless car. This is because people unknow what will happen in some emergency situation. such as driverless car  loss the signal on the highway or occur  a unexpects sutiation during high speed travelling. as a result, people fear they can not control the terriable situation which they origionally can resolve. as a result , they tend to choose to driver by themsevels.
+
+However, i believe that the benefits of driverless cars outweight it's disadvantages  which mainly because it much more safe than human. this because driverless  process based on a huge quantity of date computing, and experienced enough expriments and tests which were the pre-condition of it's useing in the real opearting. such as complexed roads condition tests and unsignal tests in some rural area. as a result , it is expected that driverless cars might more likely to resolve those kind of emergency situation which it already studyed than  a human who has naver encounter it.  In addition , human tend to loss the all activity ability for a couple of  seconds after some emergency situation which was main reason for a series of accidents.
+
+In conclusion, despite the concern of the drawbakcs, i firmly believe the benefits outweight it's disadvantages, due to the it system and cold science processes.
